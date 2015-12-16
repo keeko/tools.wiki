@@ -14,7 +14,7 @@ To manage keeko installations
 
 - *[`keeko new`](https://github.com/keeko/tools/wiki/Command:-new) - Creates a new keeko project and runs `composer install --no-dev`
 - *[`keeko install`](https://github.com/keeko/tools/wiki/Command:-install) - Installs database and keeko core system
-- *`keeko app:install vendor/name` - Installs an app with a given url
+- *`keeko app:setup vendor/name` - Installs an app with a given url
 - *`keeko module:activate vendor/name` - Activates a module
 - *`keeko module:deactivate vendor/name` - Deactivates a module 
 - *[`keeko update`](https://github.com/keeko/tools/wiki/Command:-update) - Runs `composer update --no-dev` and updates everything

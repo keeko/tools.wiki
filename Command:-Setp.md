@@ -1,4 +1,4 @@
-What the install command should possibly do:
+What the setp command should possibly do:
 
 1. Ask the user for database connection parameters, puts them into `config/database.yml`
 2. Ask for the default locale (default is: `en_US`)
